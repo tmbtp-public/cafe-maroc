@@ -50,7 +50,7 @@ Des relevés de prix datés sur des boutiques marocaines, des guides qui compare
 <ul>
   <li><strong>Prix datés.</strong> Chaque montant vient d'une page publique de revendeur marocain, lue à la date indiquée. Nous n'affichons pas de prix que nous n'avons pas vu.</li>
   <li><strong>Hypothèses visibles.</strong> Quand nous calculons un coût par tasse, les hypothèses (grammes de café, prix du paquet, nombre de tasses) sont écrites pour que vous puissiez les remplacer par les vôtres.</li>
-  <li><strong>Liens affiliés.</strong> Certains liens vers Amazon sont affiliés : si vous achetez après avoir cliqué, nous touchons une commission, sans changer le prix que vous payez. Aucun commerçant ne paie pour figurer dans un classement.</li>
+  <li><strong>Liens.</strong> Les liens renvoient vers les pages des revendeurs dont nous citons les prix. Aucune commission ne nous est versée aujourd'hui, et aucun commerçant ne paie pour figurer dans un classement.</li>
 </ul>
 """,
 ))
@@ -104,15 +104,15 @@ Si vous hésitez entre deux budgets, prenez la famille du dessus avec une machin
 
 <h3>Budget serré, une tasse le matin</h3>
 <p>Une machine à capsules compacte. La Dolce Gusto Piccolo à 699 DH ou la Krups Mini Me à 1 000 DH font le travail, et les capsules se trouvent partout au Maroc. Comptez le prix de la capsule dans votre budget mensuel avant d'acheter : c'est lui qui décide, pas la machine.</p>
-<p>[[amz:Nescafé Dolce Gusto machine|Voir les machines Dolce Gusto sur Amazon]]</p>
+<p><a class="cta" href="https://www.marjanemall.ma/p/cafetiere-a-dosette-de-longhi-piccolo-edg110-wb-0-8-l-15-bar-blanc-noir-del1738831851737" rel="noopener" target="_blank">Voir la fiche Dolce Gusto chez Marjane Mall</a></p>
 
 <h3>Deux tasses par jour, goût d'espresso</h3>
 <p>Une Dedica, à partir de 2 199 DH. Ajoutez un moulin à meules si vous achetez du grain : un bon moulin change plus la tasse qu'un changement de machine. Prévoyez aussi un détartrant, l'eau du réseau marocain étant souvent calcaire.</p>
-<p>[[amz:DeLonghi Dedica EC685|Voir les De'Longhi Dedica sur Amazon]] [[amz:moulin à café à meules|Voir les moulins à meules sur Amazon]]</p>
+<p><a class="cta" href="https://www.delonghi.ma/collections/machines-a-cafe" rel="noopener" target="_blank">Voir les Dedica chez De'Longhi Maroc</a> </p>
 
 <h3>Famille ou bureau, quatre tasses et plus</h3>
 <p>Une machine à grain, Magnifica S à 4 999 DH en entrée. Vérifiez trois choses avant de payer : la disponibilité des pièces (groupe de brassage, joints), la présence d'un service après-vente au Maroc, et le prix du café en grains près de chez vous.</p>
-<p>[[amz:DeLonghi Magnifica machine à grain|Voir les machines à grain sur Amazon]]</p>
+<p><a class="cta" href="https://www.delonghi.ma/collections/machines-a-cafe" rel="noopener" target="_blank">Voir les machines à grain chez De'Longhi Maroc</a></p>
 
 <h2>Ce qu'il faut vérifier avant d'acheter au Maroc</h2>
 <ul>
@@ -130,7 +130,7 @@ Si vous hésitez entre deux budgets, prenez la famille du dessus avec une machin
 </ul>
 
 <hr>
-<p class="small">Prix relevés le {releve} sur des pages publiques de revendeurs marocains (delonghi.ma, Electroplus, Marjane Mall, Delicecafe, Nespresso Maroc, Mediazone). Ils peuvent avoir changé depuis. Certains liens de cette page sont affiliés.</p>
+<p class="small">Prix relevés le {releve} sur des pages publiques de revendeurs marocains (delonghi.ma, Electroplus, Marjane Mall, Delicecafe, Nespresso Maroc, Mediazone). Ils peuvent avoir changé depuis. Les liens de cette page renvoient vers les revendeurs dont nous citons les prix ; aucune commission ne nous est versée aujourd'hui.</p>
 """,
 ))
 
@@ -173,6 +173,10 @@ Les prix sont ceux affichés au moment du relevé, en dirhams, sans frais de liv
 </tbody>
 </table>
 
+<div class="note">
+<strong>D'où viennent ces prix, et où mènent nos liens</strong>
+Chaque montant vient de la page publique du revendeur cité, lue à la date indiquée, et nos liens renvoient vers ce même revendeur : le prix que vous voyez ici est celui de la boutique où vous arrivez. Il peut avoir changé depuis le relevé, et une promotion peut avoir disparu. Pour un achat hors du Maroc, les prix sont en euros, la livraison internationale dépend de l'article et des frais d'importation peuvent s'ajouter : c'est traité dans <a href="/guides/acheter-machine-a-cafe-maroc.html">la page acheter au Maroc</a>.</div>
+
 <h2>Ce que le prix de la machine ne comprend pas</h2>
 <ul>
   <li><strong>Le café.</strong> C'est le poste le plus lourd sur trois ans, très au-dessus du prix de la machine dans le cas des capsules. Voir le <a href="/guides/capsules-ou-grains-cout-par-tasse.html">calcul du coût par tasse</a>.</li>
@@ -183,7 +187,7 @@ Les prix sont ceux affichés au moment du relevé, en dirhams, sans frais de liv
 
 <h2>Faut-il acheter sur Amazon depuis le Maroc ?</h2>
 <p>Parfois, pour un modèle introuvable localement. Mais le calcul n'est pas seulement le prix : il faut ajouter la livraison internationale, les taxes éventuelles à l'importation, et accepter une garantie qui ne sera pas prise en charge par un service après-vente marocain. Pour une machine de 3 000 à 8 000 DH, c'est un risque à peser. Notre page <a href="/guides/acheter-machine-a-cafe-maroc.html">acheter au Maroc</a> détaille les points à vérifier.</p>
-<p>[[amz:machine à café expresso|Voir les machines à café sur Amazon]]</p>
+<p><a class="cta" href="https://www.delonghi.ma/collections/machines-a-cafe" rel="noopener" target="_blank">Voir le catalogue De'Longhi Maroc</a></p>
 
 <hr>
 <p class="small">Relevé effectué le {releve} sur les pages publiques de delonghi.ma, Electroplus, Marjane Mall, Delicecafe, Nespresso Maroc et Mediazone. Prix en dirhams, hors livraison. Ils peuvent avoir changé depuis la publication.</p>
@@ -260,7 +264,7 @@ Entre une machine à capsules à 1 299 DH et des capsules à 7 DH, et une machin
 
 <h2>Quand les capsules gagnent quand même</h2>
 <p>Si vous buvez une seule tasse par jour, ou seulement le week-end, la machine à grain ne se rembourse pas avant longtemps, et l'entretien devient une corvée pour un appareil peu utilisé. Dans ce cas, une machine à capsules à 700–1 300 DH reste le choix rationnel. Le calcul change complètement à partir de deux tasses par jour régulières.</p>
-<p>[[amz:machine à café à grain|Voir les machines à grain sur Amazon]] [[amz:café en grains 1 kg|Voir le café en grains sur Amazon]]</p>
+<p><a class="cta" href="https://www.delonghi.ma/collections/machines-a-cafe" rel="noopener" target="_blank">Voir les machines à grain chez De'Longhi Maroc</a> </p>
 
 <hr>
 <p class="small">Calculs réalisés le {releve} à partir des prix du <a href="/guides/prix-machines-a-cafe-maroc.html">relevé de prix</a>. Les prix des capsules et du café sont des hypothèses affichées, pas des relevés : remplacez-les par les vôtres.</p>
@@ -293,7 +297,7 @@ PAGES.append(dict(
 </tbody>
 </table>
 <p>Le détartrant coûte peu, la réparation d'une pompe ou d'un bloc de chauffe coûte plusieurs centaines de dirhams, et parfois plus que la machine d'entrée de gamme. C'est le seul entretien dont l'oubli se paie comptant.</p>
-<p>[[amz:détartrant machine à café|Voir les détartrants sur Amazon]]</p>
+<p></p>
 
 <h2>2. Le broyeur, deuxième pièce fragile</h2>
 <p>Sur une machine à grain, le broyeur travaille à chaque tasse. Trois choses l'abîment : les corps étrangers (un grain de café qui a gardé un petit caillou, un cure-dent tombé dans le bac), un réglage de mouture modifié machine en marche, et l'absence de nettoyage des meules.</p>
@@ -321,10 +325,10 @@ PAGES.append(dict(
 
 <h2>Ce qu'il faut demander avant d'acheter</h2>
 <p>La question qui décide de la durée de vie d'une machine au Maroc n'est pas la marque, c'est la disponibilité des pièces. Avant de payer, demandez au vendeur : le groupe de brassage est-il disponible ? les joints ? le broyeur ? Et qui répare, au Maroc, sous garantie ? Une machine sans pièces détachées locales devient inutilisable à la première panne, même si elle était la meilleure de sa catégorie.</p>
-<p>[[amz:pastilles nettoyage machine à café|Voir les produits d'entretien sur Amazon]]</p>
+<p></p>
 
 <hr>
-<p class="small">Fréquences indicatives, à adapter à la dureté de votre eau et à la notice du fabricant. Les liens vers Amazon sont affiliés.</p>
+<p class="small">Fréquences indicatives, à adapter à la dureté de votre eau et à la notice du fabricant. Les liens renvoient vers les revendeurs cités ; aucune commission ne nous est versée aujourd'hui.</p>
 """,
 ))
 
@@ -362,7 +366,7 @@ PAGES.append(dict(
   <li><strong>Les frais à l'importation.</strong> Selon la valeur, le transporteur et le mode d'expédition, des droits et taxes peuvent s'appliquer à l'arrivée, et le montant est demandé avant la remise du colis. Demandez le total avant de payer, et prévoyez qu'un colis peut être retenu en douane plus longtemps que prévu.</li>
 </ol>
 <p>Notre règle : au-delà de 3 000 DH, l'écart de prix doit être important pour justifier la perte de la garantie locale. En dessous, la question se discute.</p>
-<p>[[amz:machine à café|Voir les machines à café sur Amazon]]</p>
+<p><a class="cta" href="https://www.delonghi.ma/collections/machines-a-cafe" rel="noopener" target="_blank">Voir les prix chez De'Longhi Maroc</a></p>
 
 <h2>4. Les pièces détachées, avant le prix</h2>
 <p>Une machine à café vit dix ans si on trouve ses pièces. Demandez avant d'acheter : le groupe de brassage, les joints et le broyeur sont-ils disponibles au Maroc, et à quel prix ? Si le vendeur ne sait pas répondre, considérez que la réponse est non.</p>
@@ -386,6 +390,6 @@ PAGES.append(dict(
 <p>La machine n'est qu'une partie de la dépense. Avant de choisir un modèle, faites le calcul du <a href="/guides/capsules-ou-grains-cout-par-tasse.html">coût par tasse</a> : sur trois ans, l'écart entre capsules et grains dépasse largement l'écart de prix entre les machines.</p>
 
 <hr>
-<p class="small">Page d'information, sans conseil juridique ni fiscal. Les règles d'importation dépendent de la valeur du colis et du transporteur : vérifiez le montant total avant de commander. Les liens vers Amazon sont affiliés.</p>
+<p class="small">Page d'information, sans conseil juridique ni fiscal. Les règles d'importation dépendent de la valeur du colis et du transporteur : vérifiez le montant total avant de commander. Les liens renvoient vers les revendeurs cités ; aucune commission ne nous est versée aujourd'hui.</p>
 """,
 ))

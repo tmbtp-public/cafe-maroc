@@ -11,7 +11,7 @@ SITE = None
 PAGES = None
 
 AMAZON_HOST = "https://www.amazon.fr/s"
-AMAZON_TAG = "tmbtpstudio-21"   # store ID Amazon Partenaire (à confirmer après création du compte)
+AMAZON_TAG = "tmbtpstudio-21"   # store ID Amazon Partenaire (compte non créé à ce jour : les liens ouvrent la bonne page mais ne créditent personne)
 
 FAMILY_LABEL = {
     "capsules": "Capsules",
@@ -109,7 +109,7 @@ FOOT = """</div></main>
 <footer class="site"><div class="wrap">
   <p><strong>{sitename}</strong> — {tagline}. Édition indépendante, Maroc.</p>
   <p>Les prix publiés sont relevés à la date indiquée sur des pages publiques de revendeurs marocains et peuvent avoir changé depuis. Ce site ne vend pas de machines.</p>
-  <p>En tant que Partenaire Amazon, nous percevons une commission sur les achats éligibles réalisés depuis nos liens, sans surcoût pour l'acheteur. Les classements ne sont pas sponsorisés.</p>
+  <p>Aucune commission ne nous est versée aujourd'hui : les liens renvoient vers les revendeurs dont nous citons les prix, et aucun commerçant ne paie pour figurer dans un classement.</p>
   <p>Contact : <a href="mailto:{email}">{email}</a> · Dernière mise à jour : {today}</p>
 </div></footer>
 </body></html>
