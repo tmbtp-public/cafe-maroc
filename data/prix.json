@@ -1,0 +1,19 @@
+{
+  "releve": "22 décembre 2026",
+  "note": "Prix en dirhams (MAD), relevés sur des pages publiques de revendeurs marocains le 22 décembre 2026. Les prix des promotions changent souvent : vérifiez la fiche avant de commander.",
+  "machines": [
+    {"modele": "De'Longhi Piccolo EDG110 (Dolce Gusto)", "famille": "capsules", "prix": 699, "enseigne": "Marjane Mall", "releve": "22/12/2026"},
+    {"modele": "Krups Dolce Gusto Mini Me", "famille": "capsules", "prix": 1000, "enseigne": "Marjane Mall", "releve": "22/12/2026"},
+    {"modele": "Krups Dolce Gusto Mini Me 2", "famille": "capsules", "prix": 1190, "enseigne": "Delicecafe", "releve": "22/12/2026"},
+    {"modele": "De'Longhi Piccolo XS (Dolce Gusto)", "famille": "capsules", "prix": 1099, "enseigne": "Marjane Mall", "releve": "22/12/2026"},
+    {"modele": "Nespresso Essenza Mini", "famille": "capsules", "prix": 1299, "enseigne": "Nespresso Maroc, Mediazone, Marjane Mall", "releve": "22/12/2026"},
+    {"modele": "De'Longhi Dedica EC685.BK", "famille": "manuelle", "prix": 2199, "enseigne": "Electroplus", "releve": "24/09/2026"},
+    {"modele": "De'Longhi Dedica Style", "famille": "manuelle", "prix": 2299, "enseigne": "delonghi.ma", "releve": "22/12/2026"},
+    {"modele": "De'Longhi Dedica Duo", "famille": "manuelle", "prix": 2999, "enseigne": "delonghi.ma", "releve": "22/12/2026"},
+    {"modele": "De'Longhi Dedica Maestro Plus", "famille": "manuelle", "prix": 3999, "enseigne": "delonghi.ma", "releve": "22/12/2026"},
+    {"modele": "De'Longhi Magnifica S", "famille": "grain", "prix": 4999, "enseigne": "delonghi.ma", "releve": "22/12/2026"},
+    {"modele": "De'Longhi La Specialista Arte EC9155", "famille": "manuelle", "prix": 5999, "enseigne": "Electroplus", "releve": "24/09/2026"},
+    {"modele": "De'Longhi Magnifica Start ECAM220.21", "famille": "grain", "prix": 7999, "enseigne": "Electroplus", "releve": "24/09/2026"},
+    {"modele": "De'Longhi La Specialista Touch", "famille": "manuelle", "prix": 8999, "enseigne": "delonghi.ma", "releve": "22/12/2026"}
+  ]
+}
