@@ -115,6 +115,40 @@ FOOT = """</div></main>
 </body></html>
 """
 
+
+NEXT_STEPS = {
+  "guides/quelle-machine-a-cafe-choisir-maroc.html": [
+    ("/guides/prix-machines-a-cafe-maroc.html", "le relevé de prix des machines au Maroc", "Avant de choisir un modèle, regardez ce qu'il coûte réellement chez les revendeurs marocains :"),
+    ("/guides/capsules-ou-grains-cout-par-tasse.html", "le coût par tasse", "Si l'hésitation porte sur le budget du café plutôt que sur la machine, le calcul est ici :"),
+  ],
+  "guides/prix-machines-a-cafe-maroc.html": [
+    ("/guides/quelle-machine-a-cafe-choisir-maroc.html", "quelle machine choisir selon votre usage", "Un prix ne veut rien dire sans usage : voici comment trancher entre les trois familles :"),
+    ("/guides/acheter-machine-a-cafe-maroc.html", "la liste à vérifier avant de payer", "Et avant de commander, les sept points qui évitent un mauvais achat :"),
+  ],
+  "guides/capsules-ou-grains-cout-par-tasse.html": [
+    ("/guides/quelle-machine-a-cafe-choisir-maroc.html", "le guide de choix par usage", "Le calcul dit quoi acheter, pas quel modèle : le guide de choix reprend la décision :"),
+    ("/guides/entretien-machine-a-cafe-grain.html", "l'entretien d'une machine à grain", "Une machine à grain coûte aussi en entretien, et c'est ce qui décide de sa durée de vie :"),
+  ],
+  "guides/entretien-machine-a-cafe-grain.html": [
+    ("/guides/acheter-machine-a-cafe-maroc.html", "les pièces détachées avant l'achat", "L'entretien ne sert à rien si les pièces sont introuvables au Maroc : c'est le premier point à vérifier avant d'acheter :"),
+    ("/guides/quelle-machine-a-cafe-choisir-maroc.html", "le guide de choix", "Si l'entretien vous fait hésiter entre les familles de machines, reprenez la décision ici :"),
+  ],
+  "guides/acheter-machine-a-cafe-maroc.html": [
+    ("/guides/prix-machines-a-cafe-maroc.html", "le relevé de prix", "Le prix que vous allez payer, comparé chez les revendeurs marocains :"),
+    ("/guides/entretien-machine-a-cafe-grain.html", "ce qui casse en premier", "Et ce qui use la machine après l'achat, pour savoir ce que la garantie ne couvrira pas :"),
+  ],
+}
+
+def next_steps(path):
+    items = NEXT_STEPS.get(path.lstrip("/"))
+    if not items:
+        return ""
+    rows = []
+    for href, label, sentence in items:
+        rows.append(f'<p>{sentence} <a href="{href}">{label}</a>.</p>')
+    return ('<hr><div class="note"><strong>La suite logique</strong>'
+            + "".join(rows) + '</div>')
+
 def render(page, data, today):
     body = page["body"]
     body = body.replace("{prix_familles}", table_familles(data))
@@ -141,7 +175,7 @@ def render(page, data, today):
             f'Prix en dirhams (MAD)</p>')
     foot = FOOT.format(sitename=SITE["name"], tagline=SITE["tagline"],
                        email=SITE["email"], today=today)
-    return head + meta + body + foot
+    return head + meta + body + next_steps(page["path"]) + foot
 
 def write(rel, text):
     path = os.path.join(BASE_DIR, rel)

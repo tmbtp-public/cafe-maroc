@@ -24,6 +24,12 @@ PAGES.append(dict(
     body="""
 <p class="lede">Le prix affiché en vitrine ne dit presque rien du coût réel d'une machine à café. Ce qui compte, c'est le nombre de tasses que vous buvez par jour, le prix de ce que vous mettez dedans, et la facilité à trouver des pièces au Maroc. Ce site sert à trancher ces trois points avec des chiffres datés, en dirhams.</p>
 
+<div class="cards">
+  <div class="card"><h3>Choisissez les capsules si…</h3><p>vous buvez une tasse par jour, ou seulement le week-end. La machine coûte 699 à 1 299 DH, la capsule 5 à 9 DH.</p></div>
+  <div class="card"><h3>Choisissez une manuelle si…</h3><p>vous buvez deux à trois tasses et vous aimez le geste. À partir de 2 199 DH, et le café moulu reste bon marché.</p></div>
+  <div class="card"><h3>Choisissez une machine à grain si…</h3><p>vous buvez quatre tasses et plus, ou vous êtes deux. À partir de 4 999 DH, mais la tasse tombe à 1,76 DH.</p></div>
+</div>
+
 <div class="note">
 <strong>Ce que vous trouverez ici</strong>
 Des relevés de prix datés sur des boutiques marocaines, des guides qui comparent les trois familles de machines, et des pages d'entretien écrites pour l'eau calcaire du pays. Chaque prix porte sa date et son enseigne.
